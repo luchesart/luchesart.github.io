@@ -2,7 +2,7 @@
 
 **Associate Professor of Computer Science** · [New Bulgarian University](https://fellows.nbu.bg/Default.asp?T_ID=6599&ptype=tinfo) · Sofia, Bulgaria
 
-**[Academic homepage](https://luchesart.github.io/luchesart/)** · [ORCID](https://orcid.org/0000-0003-1902-6473) · [lptomov@nbu.bg](mailto:lptomov@nbu.bg)
+**[Academic homepage](https://luchesart.github.io/)** · [ORCID](https://orcid.org/0000-0003-1902-6473) · [lptomov@nbu.bg](mailto:lptomov@nbu.bg)
 
 <details>
 <summary><strong>На български · Доц. д-р Лъчезар П. Томов</strong></summary>
@@ -24,7 +24,7 @@
 
 От 2015 до 2025 г. под мое ръководство в НБУ защитиха дипломните си работи 33 бакалаври и магистри.
 
-[Лична страница на български](https://luchesart.github.io/luchesart/?lang=bg) · [Топологията в действие][topology] · [Верижният фонтан][chain]
+[Лична страница на български](https://luchesart.github.io/?lang=bg) · [Топологията в действие][topology] · [Верижният фонтан][chain]
 
 </details>
 
